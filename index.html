@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kavita Gangwar Portfolio</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#222;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+header h1{
+margin:0;
+}
+
+nav{
+background:#444;
+text-align:center;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+section{
+background:white;
+margin:20px;
+padding:30px;
+border-radius:10px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+color:#333;
+}
+
+ul{
+line-height:30px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>Kavita Gangwar</h1>
+<p>Sales Coordinator</p>
+
+</header>
+
+
+<nav>
+
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#experience">Experience</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+
+<section id="about">
+
+<h2>Career Objective</h2>
+
+<p>
+Dedicated and detail-oriented Sales Coordinator with over 3 years of experience in sales operations,
+client coordination, and administrative support. Skilled in order management, team collaboration,
+and customer relationship handling. Seeking to contribute expertise in a progressive organization
+to drive efficiency and growth.
+</p>
+
+</section>
+
+
+<section id="education">
+
+<h2>Education</h2>
+
+<ul>
+
+<li>10th – U.P. Board</li>
+<li>12th – U.P. Board</li>
+<li>B.A – M.J.P.R.U Bareilly</li>
+<li>Diploma in Hardware & Networking Engineering – Jetking</li>
+
+</ul>
+
+</section>
+
+
+<section id="experience">
+
+<h2>Work Experience</h2>
+
+<h3>Bajaj Processpack Limited</h3>
+<p>Sales Coordinator (2024 – Present)</p>
+
+<h3>NatureSmith Food LLP</h3>
+<p>Sales Coordinator (2023 – 2024)</p>
+
+<h3>Hope Security Equipment Pvt Ltd</h3>
+<p>Sales Coordinator (2021 – 2023)</p>
+
+</section>
+
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<ul>
+
+<li>Strong organizational & coordination abilities</li>
+<li>Communication & interpersonal skills</li>
+<li>MS Office</li>
+<li>IndiaMART handling</li>
+<li>Customer coordination</li>
+
+</ul>
+
+</section>
+
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>📍 Gaur City, Ghaziabad</p>
+<p>📞 +91-8395035472</p>
+<p>📧 kavitagangwar142@gmail.com</p>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Kavita Gangwar Portfolio</p>
+
+</footer>
+
+
+
+<script>
+
+document.querySelectorAll("nav a").forEach(link => {
+
+link.addEventListener("click", function(e){
+
+e.preventDefault()
+
+const target = document.querySelector(this.getAttribute("href"))
+
+window.scrollTo({
+
+top: target.offsetTop - 50,
+behavior:"smooth"
+
+})
+
+})
+
+})
+
+</script>
+
+
+</body>
+</html>
